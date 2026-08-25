@@ -1,0 +1,5 @@
+../Drivers/STM32U0xx_HAL_Driver/Src/stm32u0xx_hal_dac_ex.c:122:19:HAL_DACEx_TriangleWaveGenerate	3
+../Drivers/STM32U0xx_HAL_Driver/Src/stm32u0xx_hal_dac_ex.c:177:19:HAL_DACEx_NoiseWaveGenerate	3
+../Drivers/STM32U0xx_HAL_Driver/Src/stm32u0xx_hal_dac_ex.c:222:19:HAL_DACEx_SelfCalibrate	11
+../Drivers/STM32U0xx_HAL_Driver/Src/stm32u0xx_hal_dac_ex.c:358:19:HAL_DACEx_SetUserTrimming	4
+../Drivers/STM32U0xx_HAL_Driver/Src/stm32u0xx_hal_dac_ex.c:399:10:HAL_DACEx_GetTrimOffset	1
